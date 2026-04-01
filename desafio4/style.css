@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    color: cyan;
+    text-decoration: none;
+}
+
+input, button, select {
+    padding: 10px;
+    margin: 5px;
+}
